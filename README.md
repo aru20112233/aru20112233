@@ -86,15 +86,9 @@
     <img src="https://img.icons8.com/color/48/000000/instagram-new.png" width="40" alt="Instagram"/>
   </a>
   &nbsp;
-  &nbsp;
   <a href="mailto:naryan22@iitk.ac.in" target="_blank">
     <img src="https://img.icons8.com/fluency/48/gmail.png" width="40" alt="IITK Email"/>
   </a>
 </p>
 
 ---
-
-<!-- Visitor Count -->
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=sanidhyakj&icon=10&color=6" alt="Visitor Count"/>
-</p>
